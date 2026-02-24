@@ -192,4 +192,4 @@ Connect your GitHub repository and set:
 
 ---
 
-**Ready to deploy!** Use Vercel, Netlify, or any static hosting service to launch your PWA.
+
